@@ -1,0 +1,9 @@
+{
+  "name": "mulberry-trivia",
+  "server": {
+    "entry": "main.js"
+  },
+  "dev": {
+    "subreddit": "mulberry_trivia_dev"
+  }
+}
